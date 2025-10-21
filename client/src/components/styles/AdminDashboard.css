@@ -1,0 +1,132 @@
+/* General Page Styling */
+body {
+    background-color: #e4c3fa; 
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    padding: 20px;
+}
+
+/* Container Styling */
+.container {
+    background-color: #e1cfed; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-light .navbar-brand {
+    color: #333333;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+.table th {
+    background-color: #e2e2e2;
+    color: #333;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+    margin: 8px;
+    border: none;
+    color: white;
+}
+
+.view-btn {
+    background-color: #9b59b6;
+}
+
+.update-btn {
+    background-color: #c15bea;
+}
+
+.delete-btn {
+    background-color: #ad56e6;
+}
+
+.btn:focus {
+    outline: none;
+    box-shadow: 0px 0px 6px rgba(153, 54, 193, 0.5);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f8f9fa; 
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0px 0px 6px rgba(0, 123, 255, 0.5);
+}
+
+h2 {
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #555;
+    text-align: center;
+}
+
+.Event-details {
+    background: linear-gradient(135deg, #eae2f8, #f5f0ff);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.Event-details h2 {
+    text-align: center;
+    color: #6a0dad;
+    margin-bottom: 15px;
+}
+
+.Event-details p {
+    font-size: 16px;
+    color: #333;
+    margin: 8px 0;
+}
+
+.Event-details p strong {
+    color: #6a0dad;
+}
+
+.Event-details .btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #9b59b6;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    margin-top: 15px;
+}

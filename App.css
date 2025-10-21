@@ -1,0 +1,12 @@
+.login-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .admin-login, .user-login {
+    width: 45%; 
+    text-align: center;
+  }
+  

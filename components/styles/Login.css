@@ -1,0 +1,60 @@
+/* styles/Login.css */
+
+/* Admin Section - Lighter Purple Gradient */
+/* Admin Section - Light Purple to Lavender gradient */
+.admin-section {
+    background: linear-gradient(to right, #ddb8f6, #e4c3fa, #cb97f0); /* Light Purple to Lavender gradient */
+    min-height: 100vh; /* Ensure the section takes full height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* User Section - Light Blue to Soft Purple gradient */
+.user-section {
+    background: linear-gradient(to right, #cb97f0, #e4c3fa, #ddb8f6); /* Light Blue to Soft Purple gradient */
+    min-height: 100vh; /* Ensure the section takes full height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.form-container {
+    width: 80%;
+    max-width: 400px;
+    background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent white background */
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Inputs and Buttons */
+.form-container input {
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #5f675b;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Buttons */
+.form-container button {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #6a4c9c; /* Darker Purple for admin */
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}

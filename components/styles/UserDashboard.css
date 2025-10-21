@@ -1,0 +1,92 @@
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Heading Styles */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background: #f4f4f4;
+    font-weight: bold;
+}
+
+.table tr:hover {
+    background: #f9f9f9;
+}
+
+/* Event Details Section */
+.Event-details {
+    text-align: left;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.Event-details p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* Button Styling */
+.Event-details button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.view-btn {
+    background-color: #875cb2; /* Slightly lighter purple */
+    color: white;
+}
+
+.cancel-btn {
+    background-color: #b272e6; /* Slightly deeper purple */
+    color: white;
+}
+
+.attend-btn {
+    background-color: #aa54df;
+    color: white;
+}
+
+.register-btn {
+    background-color: #9c39db; /* Slightly brighter purple */
+    color: white;
+}
+
+.table td .btn {
+    margin: 5px;
+    border-radius: 8px;
+}
